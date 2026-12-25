@@ -28,6 +28,7 @@ public class AuthController {
 
         TokenResponse response = authService.generateToken(loginRequest);
 
+
         return ResponseEntity.ok(response);
     }
 
